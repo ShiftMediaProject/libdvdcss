@@ -3,6 +3,9 @@ ShiftMediaProject libdvdcss
 [![GitHub issues](https://img.shields.io/github/issues/ShiftMediaProject/libdvdcss.svg)](https://github.com/ShiftMediaProject/libdvdcss/issues)
 [![license](https://img.shields.io/github/license/ShiftMediaProject/libdvdcss.svg)](https://github.com/ShiftMediaProject/libdvdcss)
 [![donate](https://img.shields.io/badge/donate-link-brightgreen.svg)](https://shiftmediaproject.github.io/8-donate/)
+
+Due to limited time and resources this project is no longer maintained and is provided as an archive only reference.
+
 ## ShiftMediaProject
 
 Shift Media Project aims to provide native Windows development libraries for libdvdcss and associated dependencies to support simpler creation and debugging of rich media content directly within Visual Studio. [https://shiftmediaproject.github.io/](https://shiftmediaproject.github.io/)
